@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+*.csv
+!dummy_resumes.csv
+*.npy
+*.pkl

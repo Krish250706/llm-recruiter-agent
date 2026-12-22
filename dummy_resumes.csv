@@ -1,0 +1,9 @@
+candidate_id,category,Resume_str
+101,Data Science,"Data science student. Skills: Python, SQL, machine learning, pandas, scikit-learn. Built a churn prediction model and a sales dashboard."
+102,Data Science,"ML engineer intern. Skills: Python, PyTorch, deep learning, NLP, transformers. Fine-tuned a text classifier for support tickets."
+103,Java Developer,"Backend developer. Skills: Java, Spring Boot, SQL, REST APIs. Built an order management service with MySQL."
+104,Web Designing,"Frontend designer. Skills: HTML, CSS, JavaScript, Figma. Designed responsive websites for small businesses."
+105,Android Developer,"Android developer. Skills: Kotlin, Java, Firebase, Android Studio. Published a study planner app."
+106,Data Engineer,"Data engineer. Skills: Python, SQL, Spark, Airflow. Built daily ETL pipelines for analytics teams."
+107,HR,"HR executive. Skills: recruitment, onboarding, payroll, communication. Managed campus hiring drives."
+108,C++ Developer,"Systems programmer. Skills: C++, data structures, multithreading, Linux. Wrote a low-latency message queue."
